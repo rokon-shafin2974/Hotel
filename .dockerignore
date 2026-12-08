@@ -1,0 +1,8 @@
+.git
+.vscode
+.env
+data
+logs
+manuals
+target
+tmp
